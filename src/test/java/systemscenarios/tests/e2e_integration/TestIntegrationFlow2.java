@@ -1,0 +1,4 @@
+package systemscenarios.tests.e2e_integration;
+
+public class TestIntegrationFlow2 {
+}
